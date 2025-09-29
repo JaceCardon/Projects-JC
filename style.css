@@ -1,0 +1,53 @@
+header, footer{
+    text-align: center;
+    background-color: rgb(50, 166, 204);
+    border-radius: 10px;
+    padding: 5px;
+    margin-right: 30px;
+    margin-left: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section{
+    background-color: lightblue;
+    border-radius: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+body{
+    background-color: skyblue;
+}
+
+#castle_statue_pic{
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: blue
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+.DL_food_place_subheaders{
+    text-align: center;
+}
+
+#bench_pic{
+    text-align: center;
+}
+
+table, td, th{
+    border-style: solid;
+    border-collapse: collapse;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#fun_facts{
+    text-align: center;
+}
